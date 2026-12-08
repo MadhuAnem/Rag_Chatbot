@@ -1,0 +1,56 @@
+/* Modern Glassmorphic Dashboard Design System */
+
+.main {
+    background: linear-gradient(135deg, #0f172a 0%, #1e1b4b 50%, #0f172a 100%);
+    color: #f8fafc;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.stAppHeader {
+    background: transparent;
+}
+
+/* Card glassmorphism container */
+div[data-testid="stMetricValue"] {
+    font-size: 2.2rem;
+    font-weight: 700;
+    color: #38bdf8;
+}
+
+.stButton>button {
+    background: linear-gradient(90deg, #6366f1 0%, #a855f7 100%);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    padding: 0.6rem 1.4rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+}
+
+.stButton>button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(168, 85, 247, 0.6);
+}
+
+/* Table styling */
+.dataframe {
+    border-collapse: collapse;
+    width: 100%;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.dataframe th {
+    background-color: #312e81;
+    color: #e0e7ff;
+    text-align: left;
+    padding: 12px;
+}
+
+.dataframe td {
+    background-color: #1e1b4b;
+    color: #cbd5e1;
+    padding: 10px;
+    border-bottom: 1px solid #3730a3;
+}
