@@ -86,7 +86,7 @@ C:\Madhu\Rag_Chatbot\
 
 ### 1. Install Dependencies
 ```bash
-cd C:\Madhu\Rag_Chatbot
+cd C:\Rag_Chatbot
 pip install -r requirements.txt
 ```
 
